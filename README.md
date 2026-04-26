@@ -31,7 +31,7 @@ The goal of this project is to transform raw user data into clear and simple ins
 
 ## 📊 Dashboard Preview
 
-![WAU and Stickiness](screenshots/XXX.png)
+![WAU and Stickiness](screenshots/Ekran Resmi 2026-04-26 16.31.51.png)
 
 This chart shows WAU (bars) and Stickiness (DAU/WAU) using a dual-axis visualization.
 
